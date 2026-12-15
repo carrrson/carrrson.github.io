@@ -51,3 +51,13 @@ hr {border-bottom: 3px solid #0068FF;}
 footer .inline-list li {margin-right: 40px;}
 footer a {border: none; color: #0068FF;}
 footer {margin: 0 auto; position: absolute; bottom: 55%; right: -255px; padding: 40px 0 0 0; width: 600px; -webkit-transform: rotate(-90deg);}
+
+/* Small screens: let the column shrink and move the name and links out of the corners */
+@media (max-width: 760px) {
+  .container {width: auto; max-width: 700px; padding: 24px 12px 40px;}
+  .name {position: static; display: inline-block; margin: 0 0 12px; font-size: 32px;}
+  article {padding: 12px 0;}
+  p {font-size: 18px;}
+  footer {position: static; width: auto; transform: none; -webkit-transform: none; padding: 16px 0 0;}
+  footer .inline-list li {margin-right: 24px;}
+}
